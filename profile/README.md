@@ -1,166 +1,92 @@
-# OpenThreatGrid
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=96&color=0B1220&text=OpenThreatGrid&fontColor=FFFFFF&fontSize=34&desc=Honeynet-powered%20threat%20intelligence%20for%20defenders&descAlignY=72&descSize=14" alt="OpenThreatGrid banner">
+</p>
 
-**OpenThreatGrid** is an open-source honeynet-powered platform for threat hunting, malware analysis, and cyber threat intelligence.
+<p align="center">
+  <strong>OpenThreatGrid is an open-source, honeynet-powered platform for threat hunting, malware analysis, and practical cyber threat intelligence.</strong>
+</p>
 
-We build tools, telemetry pipelines, and research workflows to collect, normalize, analyze, and report real-world attack activity from distributed honeypot sensors.
+<p align="center">
+  <a href="https://github.com/OpenThreatGrid/openthreatgrid"><img alt="Main repository" src="https://img.shields.io/badge/main%20repo-openthreatgrid-0B1220?style=flat-square"></a>
+  <a href="https://openthreatgrid.io"><img alt="Website" src="https://img.shields.io/badge/website-openthreatgrid.io-2563EB?style=flat-square"></a>
+  <img alt="Focus" src="https://img.shields.io/badge/focus-defensive%20security-16A34A?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-E11D48?style=flat-square">
+</p>
 
-## Mission
-
-OpenThreatGrid aims to help defenders, researchers, students, and security communities understand real-world cyber threats through open-source telemetry, practical threat hunting, and responsible threat intelligence sharing.
-
-Our focus areas:
-
-- Threat Hunting
-- Threat Intelligence
-- Honeynet Telemetry
-- Malware and Botnet Analysis
-- Attack Pattern Research
-- Kubernetes-native Security Lab
-- Community-driven Cyber Defense
-
-## What We Are Building
-
-OpenThreatGrid is designed as a modular platform that combines honeypot sensors, log pipelines, analysis workers, dashboards, and automated reporting.
-
-Core components:
-
-- **Honeypot Sensors**  
-  Collect attack activity from exposed services such as SSH, Telnet, HTTP, and other internet-facing protocols.
-
-- **Telemetry Pipeline**  
-  Normalize raw honeypot logs into structured security events.
-
-- **Threat Intelligence Engine**  
-  Analyze brute-force attempts, payload delivery patterns, botnet behavior, suspicious commands, and attacker infrastructure.
-
-- **Malware & Botnet Analysis Reports**  
-  Generate recurring reports from observed attack patterns and honeypot telemetry.
-
-- **Dashboard & Visualization**  
-  Provide visibility into attack trends, top source networks, common credentials, commands, payloads, and suspected botnet activity.
-
-## Project Scope
-
-OpenThreatGrid focuses on the intersection of:
-
-```text
-Threat Hunting + Threat Intelligence + Honeynet + Malware Analysis
-```
-
-The initial MVP is planned as a Kubernetes-native platform using:
-
-- Cowrie honeypot
-- FastAPI ingestion API
-- PostgreSQL event storage
-- Redis queue
-- Parser and enrichment workers
-- Grafana dashboard
-- Markdown-based threat report generator
-
-## Main Repository
-
-The main project repository:
-
-[github.com/OpenThreatGrid/openthreatgrid](https://github.com/OpenThreatGrid/openthreatgrid)
-
-## Planned Repositories
-
-As the project grows, components may be separated into dedicated repositories:
-
-- `openthreatgrid` — main monorepo
-- `otg-sensor` — honeypot sensor agent
-- `otg-api` — ingestion and query API
-- `otg-worker` — parser and enrichment workers
-- `otg-dashboard` — dashboard and visualization
-- `otg-helm` — Kubernetes and Helm deployment
-- `otg-docs` — documentation and research notes
-
-For now, development starts from the main monorepo.
-
-## Guiding Principles
-
-OpenThreatGrid follows these principles:
-
-- Open-source first
-- Safe honeypot operation
-- No unauthorized access
-- No offensive abuse
-- Privacy-aware telemetry collection
-- Responsible data sharing
-- Research for public benefit
-- Community-driven learning
-
-## Safety Notice
-
-OpenThreatGrid is a defensive and research-oriented project.
-
-This project is intended for:
-
-- Security research
-- Threat intelligence
-- Honeypot telemetry collection
-- Malware and botnet behavior analysis
-- Cybersecurity education
-- Defensive monitoring
-
-This project is **not** intended for unauthorized access, exploitation, malware deployment, or offensive cyber activity.
-
-## Collaboration Goals
-
-OpenThreatGrid is inspired by public-benefit cybersecurity initiatives and aims to support collaboration with:
-
-- Cybersecurity communities
-- Students and researchers
-- Network defenders
-- CSIRT/CERT communities
-- Open-source security projects
-- Public-benefit threat intelligence organizations
-
-Long-term collaboration goals include contributing regional honeypot telemetry, publishing public reports, and supporting responsible threat intelligence sharing.
-
-## Status
-
-OpenThreatGrid is currently in early development.
-
-Initial development focus:
-
-- Project structure
-- Documentation
-- Kubernetes deployment
-- Cowrie honeypot sensor
-- Event ingestion API
-- Log parser
-- Basic dashboard
-- Weekly threat report generator
-
-## Get Involved
-
-OpenThreatGrid welcomes contributors interested in:
-
-- Honeypot deployment
-- Python backend development
-- Kubernetes and DevOps
-- Threat intelligence
-- Malware analysis
-- Detection engineering
-- Dashboarding and visualization
-- Documentation
-- Security research
-
-More contribution guidelines will be available in the main repository.
-
-## License
-
-OpenThreatGrid will be released as an open-source project.
-
-
-```text
-Apache License 2.0
-```
-
-
+<p align="center">
+  <a href="https://github.com/OpenThreatGrid/openthreatgrid"><strong>Explore the main repository</strong></a>
+  &nbsp;|&nbsp;
+  <a href="https://openthreatgrid.io"><strong>Visit the website</strong></a>
+</p>
 
 ---
 
-**OpenThreatGrid**  
-Open-source threat hunting grid powered by honeynet telemetry.
+## Mission
+
+OpenThreatGrid helps defenders, researchers, students, and security communities understand real-world attack behavior through open honeynet telemetry, responsible threat intelligence sharing, and reproducible security research workflows.
+
+The project is defensive by design. It is intended for threat research, telemetry collection, malware and botnet behavior analysis, detection engineering, cybersecurity education, and community-driven cyber defense.
+
+## Core Focus Areas
+
+- **Honeynet telemetry**: collect activity from exposed services such as SSH, Telnet, HTTP, and other internet-facing protocols.
+- **Threat hunting**: identify attacker behavior, recurring patterns, suspicious commands, payload delivery attempts, and infrastructure indicators.
+- **Threat intelligence**: normalize, enrich, analyze, and report observed attack activity in a practical format for defenders.
+- **Malware and botnet analysis**: study payloads, botnet behavior, brute-force campaigns, credential abuse, and command execution patterns.
+- **Kubernetes-native security lab**: provide a reproducible environment for sensors, pipelines, dashboards, workers, and reporting.
+
+## Main Repositories
+
+| Repository | Purpose | Status |
+| --- | --- | --- |
+| [`openthreatgrid`](https://github.com/OpenThreatGrid/openthreatgrid) | Main monorepo for the OpenThreatGrid platform | Active planning and early development |
+| `otg-sensor` | Honeypot sensor agent and deployment assets | Planned |
+| `otg-api` | Ingestion and query API | Planned |
+| `otg-worker` | Parser, enrichment, and analysis workers | Planned |
+| `otg-dashboard` | Dashboards and visualization | Planned |
+| `otg-helm` | Kubernetes and Helm deployment | Planned |
+| `otg-docs` | Documentation, research notes, and reports | Planned |
+
+Development currently starts in the main monorepo. Components may be split into dedicated repositories as the platform matures.
+
+## Current Status
+
+OpenThreatGrid is in early development. The initial MVP is focused on building a Kubernetes-native research platform that connects honeypot sensors, event ingestion, structured storage, enrichment workers, dashboards, and report generation.
+
+Short-term roadmap:
+
+- Establish the project structure and contribution workflow.
+- Deploy Cowrie-based honeypot sensors.
+- Build the FastAPI ingestion service.
+- Store normalized events in PostgreSQL.
+- Add Redis-backed parser and enrichment workers.
+- Publish Grafana dashboards for attack trends and telemetry summaries.
+- Generate recurring Markdown-based threat reports.
+
+## Guiding Principles
+
+- Open-source first.
+- Safe honeypot operation.
+- No unauthorized access or offensive abuse.
+- Privacy-aware telemetry collection.
+- Responsible data sharing.
+- Research for public benefit.
+- Community-driven learning.
+
+## Contributing
+
+OpenThreatGrid welcomes contributors interested in defensive security research, Python backend development, Kubernetes and DevOps, threat intelligence, malware analysis, detection engineering, dashboards, documentation, and community education.
+
+Contribution guidelines will be published in the main repository. Until then, the best place to start is the [`openthreatgrid`](https://github.com/OpenThreatGrid/openthreatgrid) repository.
+
+## Contact
+
+- Website: [openthreatgrid.io](https://openthreatgrid.io)
+- Main repository: [github.com/OpenThreatGrid/openthreatgrid](https://github.com/OpenThreatGrid/openthreatgrid)
+
+---
+
+<p align="center">
+  <strong>OpenThreatGrid</strong><br>
+  Open-source threat hunting grid powered by honeynet telemetry.
+</p>
